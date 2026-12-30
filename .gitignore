@@ -1,0 +1,22 @@
+# Local workspace layouts & UI preferences (user-specific)
+workspace_layout*.json
+ssg_workspace_prefs.json
+layouts/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs & compiled binaries
+*.log
+*.exe
+
+# Environment & secrets
+.env
+.env.*
+
+# Local staging / temp artifacts
+_github_staging/
+*.tmp
+*.ico
