@@ -2,6 +2,8 @@
 
 Standalone, zero-dependency, per-monitor DPI-aware workspace capture and launcher for Windows 10/11. Captures and restores your browser windows (profiles, tabs, exact coordinates) and File Explorer windows/tabs with DWM invisible-border compensation across multi-monitor and mixed-DPI setups.
 
+![SSG Workspace dual-monitor setup with Manage Layouts dialog and Jump List](assets/ssg_workspace.png)
+
 ## Quick Start
 1. Ensure **Python 3.10+** is installed and on `PATH`.
 2. Run `setup.bat` to compile `SSGWorkspace.exe`, create the Desktop and Start Menu shortcuts, and register the Jump List.
